@@ -1,6 +1,6 @@
-Welcome to the CodeGen wiki!
-
 # CodeGen
+
+Welcome to the CodeGen wiki!
 
 ## Install
 
