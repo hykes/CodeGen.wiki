@@ -1,5 +1,6 @@
 Welcome to the CodeGen wiki!
-[toc]
+
+[TOC]
 
 # CodeGen
 
