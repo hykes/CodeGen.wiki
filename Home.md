@@ -1,7 +1,5 @@
 Welcome to the CodeGen wiki!
 
-[TOC]
-
 # CodeGen
 
 ## Install
